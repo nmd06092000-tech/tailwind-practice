@@ -3,7 +3,7 @@ import HelloWorld from './components/HelloWorld.vue'
 </script>
 
 <template>
-<div class="min-h-screen p-6 bg-slate-100">
+<div class="h-80 p-6 bg-slate-100">
   <!-- <div class="h-80 bg-slate-200 rounded-lg flex flex-col items-center justify-center gap-5">
     <div class="w-16 h-16 bg-white rounded-xl shadow flex items-center justify-center font-semibold">
      Card
@@ -28,7 +28,7 @@ import HelloWorld from './components/HelloWorld.vue'
     
   </div> -->
 
-  <div class="h-80 rounded-lg overflow-hidden shadow bg-white flex">
+  <!-- <div class="h-80 rounded-lg overflow-hidden shadow bg-white flex">
     <aside class="w-64 bg-slate-800 text-white p-4">
       <div class="font-bold mb-4">Menu</div>
       <ul class="flex flex-col gap-3 text-slate-200">
@@ -45,7 +45,16 @@ import HelloWorld from './components/HelloWorld.vue'
       <h2 class="text-lg font-semibold">Content</h2>
       <p class="text-slate-600">Nguyen Van A</p>
     </main>
-  </div>
+  </div> -->
+  
+    <div class="flex flex-col justify-center items-center gap-4">
+      <div class="order-2 sm:order-1 w-24 h-24 rounded bg-orange-400 flex items-center justify-center font-bold text-white">A</div>
+      <div class="order-3 sm:order-2 w-24 h-24 rounded bg-amber-400 flex  items-center justify-center font-bold text-white">B</div>
+      <div class="order-1 sm:order-3 w-24 h-24 rounded bg-emerald-400 flex items-center justify-center font-bold text-white">C</div>
+    </div>
+  
+
+
 </div>
   <!-- <HelloWorld /> -->
 </template>
