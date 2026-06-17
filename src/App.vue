@@ -47,12 +47,32 @@ import HelloWorld from './components/HelloWorld.vue'
     </main>
   </div> -->
   
-    <div class="flex flex-col justify-center items-center gap-4">
+    <!-- <div class="flex flex-col justify-center items-center gap-4">
       <div class="order-2 sm:order-1 w-24 h-24 rounded bg-orange-400 flex items-center justify-center font-bold text-white">A</div>
       <div class="order-3 sm:order-2 w-24 h-24 rounded bg-amber-400 flex  items-center justify-center font-bold text-white">B</div>
       <div class="order-1 sm:order-3 w-24 h-24 rounded bg-emerald-400 flex items-center justify-center font-bold text-white">C</div>
-    </div>
-  
+    </div> -->
+ 
+ 
+    <!-- <div class="flex flex-col md:flex-row gap-4">
+    <div class="flex-1 bg-white rounded-lg shadow p-4">Card 1</div>
+    <div class="flex-1 bg-red-200 rounded-lg shadow p-4 ">Card 2</div>
+    <div class="flex-1 bg-green-300 rounded-lg shawdow p-4">Card 3</div>
+  </div> -->
+
+  <div class="h-80 bg-amber-200 rounded-lg shadow p-4 flex flex-grap content-evenly gap-3">10 Item
+    <div class="w-24 h-10 bg-slate-200 rounded flex items-center justify-center">1</div>
+    <div class="w-24 h-10 bg-slate-200 rounded flex items-center justify-center">2</div>
+    <div class="w-24 h-10 bg-slate-200 rounded flex items-center justify-center">3</div>
+    <div class="w-24 h-10 bg-slate-200 rounded flex items-center justify-center">4</div>
+    <div class="w-24 h-10 bg-slate-200 rounded flex items-center justify-center">5</div>
+    <div class="w-24 h-10 bg-slate-200 rounded flex items-center justify-center">6</div>
+    <div class="w-24 h-10 bg-slate-200 rounded flex items-center justify-center" >7</div>
+    <div class="w-24 h-10 bg-slate-200 rounded flex items-center justify-center">8</div>
+    <div class="w-24 h-10 bg-slate-200 rounded flex items-center justify-center">9</div>
+    <div class="w-24 h-10 bg-slate-200 rounded flex items-center justify-center">10</div>
+
+  </div>
 
 
 </div>
